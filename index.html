@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avdija IT & Digitalservice – Ihr Auftrag. Unsere Priorität.</title>
+<meta name="description" content="IT-Beratung, Einrichtung und Betreuung von Geräten für Privatpersonen und Kleinunternehmen in Oerlinghausen, Detmold, Bielefeld und Umgebung.">
+<link rel="icon" href="logo.png">
+<style>
+:root{--bg:#0b1220;--card:#121c31;--line:#22314f;--txt:#e8eefc;--mute:#9fb0d0;--acc:#3b82f6;--acc2:#22d3ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:var(--acc2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none;color:var(--txt)}
+.brand img{height:44px;width:auto;background:#f9f9f9;border-radius:8px;padding:2px 6px}
+nav a{color:var(--mute);text-decoration:none;margin-left:18px;font-size:.95rem}
+nav a:hover{color:var(--txt)}
+.hero{padding:56px 0 48px}
+.hero .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);border:1px solid var(--line);padding:4px 12px;border-radius:99px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:16px 0}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);font-size:1.1rem;max-width:560px}
+.btn{display:inline-block;background:var(--acc);color:#fff;border:0;padding:13px 24px;border-radius:10px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt);margin-left:8px}
+.logocard{background:#f9f9f9;border-radius:20px;padding:20px;box-shadow:0 20px 60px rgba(59,130,246,.18)}
+.logocard img{width:100%;height:auto;display:block}
+section{padding:56px 0}
+h2{font-size:1.8rem;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--mute);font-size:.95rem}
+.ico{font-size:1.6rem;margin-bottom:8px}
+.me{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.me img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:14px;display:block}
+.me p{color:var(--mute);margin:0 0 14px}
+.me .name{font-size:1.4rem;font-weight:700;color:var(--txt);margin:0}
+.me .role{color:var(--acc2);margin:0 0 14px;font-size:.95rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:.85rem;color:var(--mute);display:block;margin-bottom:4px}
+input,textarea{width:100%;background:#0b1220;border:1px solid var(--line);color:var(--txt);border-radius:9px;padding:12px;font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+textarea{min-height:140px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--mute)}
+.chk input{width:auto;margin-top:4px}
+.hp{position:absolute;left:-9999px}
+#status{font-size:.95rem}
+.ok{color:#4ade80}.err{color:#f87171}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:.9rem}
+footer a{margin-left:16px;color:var(--mute)}
+.legal{display:none;padding:48px 0}
+.legal h2{margin-top:28px}.legal p,.legal li{color:var(--mute)}
+.todo{background:#3b2a05;color:#fbbf24;padding:0 4px;border-radius:4px}
+@media(max-width:760px){.hero .grid,.about,.row,.me{grid-template-columns:1fr}.me img{max-width:300px}nav a.hide{display:none}.btn.ghost{margin:10px 0 0}.brand span{font-size:.9rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#" onclick="show('main')"><img src="logo.png" alt="Logo Avdija IT &amp; Digitalservice" onerror="this.style.display='none'"><span>Avdija IT &amp; Digitalservice</span></a>
+  <nav><a class="hide" href="#leistungen" onclick="show('main')">Leistungen</a><a class="hide" href="#warum" onclick="show('main')">Warum ich</a><a class="hide" href="#ueber-mich" onclick="show('main')">Über mich</a><a href="#kontakt" onclick="show('main')">Kontakt</a></nav>
+</div></header>
+
+<main id="main">
+<div class="hero"><div class="wrap grid">
+  <div>
+    <span class="tag">IT-Service · Oerlinghausen &amp; Umgebung</span>
+    <h1>Ihr Auftrag. <span>Unsere Priorität.</span></h1>
+    <p class="lead">Ich berate Privatpersonen und Kleinunternehmen und richte ihre Geräte ein – und betreue sie danach weiter. Verständlich erklärt, zuverlässig umgesetzt.</p>
+    <p><a class="btn" href="#kontakt">Anfrage senden</a><a class="btn ghost" href="#leistungen">Leistungen ansehen</a></p>
+  </div>
+  <div class="logocard"><img src="logo.png" alt="Avdija IT &amp; Digitalservice"></div>
+</div></div>
+
+<section id="leistungen"><div class="wrap">
+  <h2>Leistungen</h2><p class="sub">Für Privathaushalte und kleine Betriebe.</p>
+  <div class="cards">
+    <div class="card"><div class="ico">💡</div><h3>Beratung</h3><p>Welches Gerät, welche Software, welches Setup passt zu Ihnen? Ehrliche Empfehlung statt Verkaufsdruck.</p></div>
+    <div class="card"><div class="ico">🖥️</div><h3>Einrichtung</h3><p>PC, Notebook, Smartphone, Tablet, Drucker, WLAN/Router – startklar eingerichtet.</p></div>
+    <div class="card"><div class="ico">🛠️</div><h3>Betreuung</h3><p>Ansprechpartner bei Fragen und Problemen, Updates, Datensicherung und Pflege Ihrer Geräte.</p></div>
+    <div class="card"><div class="ico">🏢</div><h3>Kleinunternehmen</h3><p>Praktische IT für den Arbeitsalltag: Arbeitsplätze, E-Mail, Drucker, einfache Digitalisierung.</p></div>
+  </div>
+</div></section>
+
+<section id="warum"><div class="wrap">
+  <h2>Warum Sie mich beauftragen sollten</h2><p class="sub">Ich bin jung – und genau das ist ein Vorteil.</p>
+  <div class="cards">
+    <div class="card"><h3>Mit moderner Technik aufgewachsen</h3><p>Ich kenne aktuelle Geräte, Apps und Dienste aus dem täglichen Gebrauch.</p></div>
+    <div class="card"><h3>Verständlich statt Fachchinesisch</h3><p>Ich erkläre so, dass Sie es danach selbst verstehen.</p></div>
+    <div class="card"><h3>Persönlich &amp; direkt</h3><p>Sie haben einen festen Ansprechpartner, keine Hotline.</p></div>
+    <div class="card"><h3>Transparent &amp; fair</h3><p>Klare Absprache vor dem Auftrag, keine versteckten Kosten.</p></div>
+    <div class="card"><h3>Diskret</h3><p>Ihre Daten und Geräte werden vertraulich behandelt.</p></div>
+    <div class="card"><h3>Ihre Priorität ist meine</h3><p>Ihr Auftrag steht im Mittelpunkt – bis das Problem gelöst ist.</p></div>
+  </div>
+</div></section>
+
+<section id="ueber-mich"><div class="wrap">
+  <h2>Über mich</h2><p class="sub">Wer hinter Avdija IT &amp; Digitalservice steht.</p>
+  <div class="me">
+    <img src="foto.jpg" alt="Leon Avdija, Inhaber von Avdija IT &amp; Digitalservice">
+    <div>
+      <p class="name">Leon Avdija</p>
+      <p class="role">Inhaber · Avdija IT &amp; Digitalservice</p>
+      <p>Hallo, ich bin Leon! IT ist für mich kein Job von der Stange, sondern eine echte Leidenschaft – von Geräten und Netzwerken bis zu Software. Mit Avdija IT &amp; Digitalservice helfe ich Privatpersonen und Kleinunternehmen in Oerlinghausen und Umgebung, dass ihre Technik einfach funktioniert.</p>
+      <p>Ich bin jung, aber ich nehme jeden Auftrag ernst: Ich höre zu, erkläre verständlich und bleibe dran, bis es läuft. Mein Gewerbe führe ich mit Zustimmung meiner Eltern und Genehmigung des Familiengerichts.</p>
+      <p><a class="btn" href="#kontakt">Sprechen Sie mich an</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="kontakt"><div class="wrap about">
+  <div>
+    <h2>Anfrage senden</h2>
+    <p class="sub">Schildern Sie kurz Ihr Anliegen. Ich melde mich bei Ihnen.</p>
+    <p>📍 Oerlinghausen · Einsatz vor Ort in Detmold, Bielefeld und Umgebung</p>
+    <p>✉️ <a href="mailto:avdija.itservice@outlook.de">avdija.itservice@outlook.de</a><br>
+    📞 <a href="tel:+4952029255233">05202 9255233</a><br>
+    📱 <a href="tel:+491727853555">0172 7853555</a></p>
+  </div>
+  <form id="f" novalidate>
+    <input type="hidden" name="access_key" value="b3310e44-bc81-4ec5-b6d0-119c29c8d136">
+    <input type="hidden" name="from_name" value="Webseite Avdija IT & Digitalservice">
+    <input type="text" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+    <div class="row">
+      <div><label for="email">E-Mail *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <div><label for="tel">Telefonnummer</label><input id="tel" name="telefon" type="tel" autocomplete="tel"></div>
+    </div>
+    <div><label for="subject">Betreff *</label><input id="subject" name="subject" required maxlength="120"></div>
+    <div><label for="msg">Ihr Anliegen *</label><textarea id="msg" name="message" required maxlength="3000"></textarea></div>
+    <label class="chk"><input type="checkbox" id="dsgvo" required><span>Ich habe die <a href="#datenschutz" onclick="show('datenschutz')">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verarbeitet werden. *</span></label>
+    <button class="btn" type="submit">Nachricht senden</button>
+    <div id="status" role="status"></div>
+  </form>
+</div></section>
+</main>
+
+<div id="impressum" class="legal"><div class="wrap">
+  <p><a href="#" onclick="show('main')">← Zurück</a></p>
+  <h1>Impressum</h1>
+  <h2>Angaben gemäß § 5 DDG</h2>
+  <p>Leon Avdija<br>Avdija IT &amp; Digitalservice<br>Am Brinkhof 2<br>33813 Oerlinghausen</p>
+  <h2>Kontakt</h2>
+  <p>Telefon: 05202 9255233<br>Mobil: 0172 7853555<br>E-Mail: avdija.itservice@outlook.de</p>
+  <h2>Umsatzsteuer</h2>
+  <p>Kleingewerbe. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</p>
+  <h2>Hinweis zur Geschäftsführung</h2>
+  <p>Das Gewerbe wird mit Einwilligung der gesetzlichen Vertreter und mit Genehmigung des Familiengerichts gemäß § 112 BGB geführt.</p>
+  <h2>Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)</h2>
+  <p>Leon Avdija, Anschrift wie oben.</p>
+</div></div>
+
+<div id="datenschutz" class="legal"><div class="wrap">
+  <p><a href="#" onclick="show('main')">← Zurück</a></p>
+  <h1>Datenschutzerklärung</h1>
+  <h2>1. Verantwortlicher</h2>
+  <p>Leon Avdija, Avdija IT &amp; Digitalservice, Am Brinkhof 2, 33813 Oerlinghausen<br>Telefon: 05202 9255233 · Mobil: 0172 7853555<br>E-Mail: avdija.itservice@outlook.de</p>
+  <h2>2. Hosting</h2>
+  <p>Diese Seite wird bei GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) gehostet. Beim Aufruf der Seite verarbeitet GitHub technisch bedingt Server-Logdaten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite). Dabei kann eine Übermittlung in die USA stattfinden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (sicherer und stabiler Betrieb der Webseite). Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub.</p>
+  <h2>3. Kontaktformular</h2>
+  <p>Bei Nutzung des Formulars verarbeite ich E-Mail-Adresse, Telefonnummer (freiwillig), Betreff und Nachricht, um Ihre Anfrage zu bearbeiten. Die Übermittlung erfolgt über den Dienst Web3Forms (web3forms.com), der die Nachricht per E-Mail an mich weiterleitet und die Daten dafür kurzzeitig verarbeitet. Rechtsgrundlage: Art. 6 Abs. 1 lit. a (Einwilligung) bzw. lit. b DSGVO (vorvertragliche Maßnahmen). Die Daten werden gelöscht, sobald die Anfrage erledigt ist und keine Aufbewahrungspflichten bestehen. Schreiben Sie mir per E-Mail, werden Ihre Angaben ebenfalls nur zur Bearbeitung Ihrer Anfrage verwendet.</p>
+  <h2>4. Ihre Rechte</h2>
+  <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit sowie auf Widerruf einer erteilten Einwilligung. Kontakt: siehe Punkt 1. Beschwerderecht bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.</p>
+  <h2>5. Foto</h2>
+  <p>Das Foto auf dieser Seite wird mit Einwilligung der abgebildeten Person bzw. ihrer gesetzlichen Vertreter veröffentlicht.</p>
+</div></div>
+
+<footer><div class="wrap">© <span id="y"></span> Avdija IT &amp; Digitalservice
+  <span style="float:right"><a href="#impressum" onclick="show('impressum')">Impressum</a><a href="#datenschutz" onclick="show('datenschutz')">Datenschutz</a></span>
+</div></footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+function show(v){
+  ['main','impressum','datenschutz'].forEach(function(id){document.getElementById(id).style.display=(id===v)?'block':'none'});
+  if(v!=='main')window.scrollTo(0,0);
+}
+(function(){var h=location.hash.slice(1);if(h==='impressum'||h==='datenschutz')show(h);})();
+var f=document.getElementById('f'),st=document.getElementById('status');
+f.addEventListener('submit',function(e){
+  e.preventDefault();st.className='';st.textContent='';
+  if(!f.email.value||!f.subject.value||!f.message.value||!document.getElementById('dsgvo').checked||!f.email.checkValidity()){
+    st.className='err';st.textContent='Bitte E-Mail, Betreff, Anliegen und Einwilligung ausfüllen.';return;}
+  if(f.botcheck.value)return;
+  st.textContent='Wird gesendet …';
+  var d=Object.fromEntries(new FormData(f).entries());
+  d.subject='Anfrage: '+d.subject;
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
+   .then(function(r){return r.json()}).then(function(j){
+     if(j.success){st.className='ok';st.textContent='Danke! Ihre Nachricht ist angekommen. Ich melde mich bei Ihnen.';f.reset();}
+     else throw new Error();
+   }).catch(function(){st.className='err';st.innerHTML='Senden fehlgeschlagen. Bitte schreiben Sie direkt an <a href="mailto:avdija.itservice@outlook.de">avdija.itservice@outlook.de</a>.';});
+});
+</script>
+</body>
+</html>
